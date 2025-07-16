@@ -30,18 +30,12 @@ node_modules/
 .yarn-integrity
 
 # Environment variables
-.env
-.env.local
-.env.development
-.env.test
-.env.production
 
 # Build output
 dist/
 build/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -65,3 +59,7 @@ junit.xml
 # Temporary files
 tmp/
 temp/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
